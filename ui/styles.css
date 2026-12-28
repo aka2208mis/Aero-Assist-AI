@@ -1,0 +1,899 @@
+@import url("https://fonts.googleapis.com/css2?family=Mulish:wght@700;800&family=Source+Sans+3:wght@400;600&display=swap");
+
+:root {
+  --aa-crimson: #DC143C;
+  --aa-crimson-dark: #A50F2D;
+  --aa-white: #FFFFFF;
+  --aa-blush: #FFF0F3;
+  --aa-light-grey: #F5F5F5;
+  --aa-ink: #1C1C1F;
+  --aa-grey: #5A5A60;
+  --aa-border: #DADADD;
+  --aa-amber: #FFF4DB;
+  --aa-amber-ink: #5C3B00;
+  --aa-space-1: 8px;
+  --aa-space-2: 16px;
+  --aa-space-3: 24px;
+  --aa-space-4: 32px;
+  --aa-radius: 5px;
+  --aa-content-width: 1200px;
+}
+
+html {
+  scroll-padding-top: 84px;
+}
+
+html,
+body,
+[data-testid="stAppViewContainer"] {
+  background: var(--aa-white) !important;
+  color: var(--aa-ink);
+  font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+
+[data-testid="stHeader"],
+[data-testid="stToolbar"],
+[data-testid="stDecoration"],
+[data-testid="stStatusWidget"],
+#MainMenu,
+[data-testid="stFooter"],
+footer:not(.aa-footer) {
+  display: none !important;
+}
+
+[data-testid="stMain"] {
+  padding-top: 0 !important;
+}
+
+.block-container {
+  width: min(var(--aa-content-width), calc(100% - 48px));
+  max-width: var(--aa-content-width);
+  padding: 0 0 24px !important;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--aa-ink);
+  font-family: "Mulish", "Segoe UI", Arial, sans-serif;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 56px;
+  line-height: 1.1;
+}
+
+h2,
+h3 {
+  font-size: 24px;
+  line-height: 1.25;
+}
+
+p,
+label,
+input,
+button,
+[data-testid="stText"] {
+  font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+}
+
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] p {
+  color: var(--aa-grey);
+  font-size: 14px;
+}
+
+[data-testid="stMarkdownContainer"] {
+  color: var(--aa-ink);
+}
+
+[data-testid="stHorizontalBlock"] {
+  gap: var(--aa-space-3);
+}
+
+.st-key-top-bar {
+  position: relative;
+  box-sizing: border-box;
+  width: 100vw;
+  max-width: none !important;
+  min-height: 72px;
+  padding: 0 24px;
+  margin: 0 0 0 calc((100% - 100vw) / 2);
+  border-bottom: 1px solid var(--aa-border);
+}
+
+.aa-top-nav {
+  display: flex;
+  width: 100%;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.st-key-top-bar:has(.st-key-delete-session-action) .aa-top-nav {
+  padding-right: 136px;
+}
+
+.st-key-delete-session-action {
+  position: absolute;
+  top: 50%;
+  right: 24px;
+  width: auto;
+  transform: translateY(-50%);
+}
+
+.st-key-top-bar [data-testid="stElementContainer"]:has(.st-key-delete-session-action) {
+  position: absolute;
+  top: 50%;
+  right: 24px;
+  width: auto;
+  transform: translateY(-50%);
+}
+
+.st-key-delete-session-action {
+  top: auto;
+  right: auto;
+  transform: none;
+}
+
+.st-key-delete-session-action [data-testid="stButton"] button {
+  min-height: 28px;
+  padding: 2px 6px;
+  border: 0;
+  background: var(--aa-white);
+  color: var(--aa-grey);
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.st-key-delete-session-action [data-testid="stButton"] button:hover {
+  border: 0;
+  background: var(--aa-white);
+  color: var(--aa-crimson-dark);
+}
+
+[data-testid="stProgressBar"] > div > div {
+  background: var(--aa-crimson);
+}
+
+.aa-brand {
+  color: var(--aa-crimson);
+  font-family: "Mulish", "Segoe UI", Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.aa-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(16px, 2.5vw, 36px);
+}
+
+.aa-nav a {
+  color: var(--aa-grey);
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.aa-nav a:hover,
+.aa-secondary-link:hover {
+  color: var(--aa-crimson-dark);
+}
+
+.aa-primary-link,
+.aa-secondary-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 18px;
+  border: 1px solid var(--aa-crimson);
+  border-radius: var(--aa-radius);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.aa-primary-link {
+  background: var(--aa-crimson);
+  color: var(--aa-white) !important;
+}
+
+.aa-primary-link:hover {
+  border-color: var(--aa-crimson-dark);
+  background: var(--aa-crimson-dark);
+}
+
+.aa-secondary-link {
+  border-color: var(--aa-crimson);
+  background: var(--aa-white);
+  color: var(--aa-crimson) !important;
+}
+
+.aa-secondary-link:hover {
+  background: var(--aa-blush);
+}
+
+.st-key-hero-section {
+  min-height: 420px;
+  padding-block: 0;
+  overflow: visible;
+}
+
+.st-key-hero-section > [data-testid="stHorizontalBlock"] {
+  min-height: 420px;
+  gap: 0;
+}
+
+.aa-hero-copy {
+  max-width: 550px;
+  padding: 40px 32px 40px 0;
+}
+
+.aa-hero-copy h1 {
+  margin: 0;
+  color: var(--aa-ink);
+  font-size: 56px;
+  font-weight: 800;
+  letter-spacing: -1.7px;
+  line-height: 1.1;
+}
+
+.aa-hero-copy p {
+  max-width: 500px;
+  margin: 20px 0 0;
+  color: var(--aa-grey);
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.aa-hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.aa-hero-art {
+  position: relative;
+  display: grid;
+  width: calc(100% + max(24px, (100vw - 1200px) / 2));
+  min-height: 420px;
+  margin-right: calc(-1 * max(24px, (100vw - 1200px) / 2));
+  place-items: center;
+  overflow: hidden;
+  background: var(--aa-crimson);
+  clip-path: polygon(12% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.aa-hero-art svg {
+  width: min(94%, 600px);
+  height: auto;
+  overflow: visible;
+}
+
+.aa-route {
+  fill: none;
+  stroke: var(--aa-white);
+  stroke-dasharray: 8 12;
+  stroke-linecap: round;
+  stroke-width: 3;
+}
+
+.aa-plane {
+  fill: var(--aa-white);
+}
+
+.aa-plane-mark {
+  fill: none;
+  stroke: var(--aa-crimson);
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+.st-key-search-strip {
+  position: relative;
+  padding: 20px;
+  border: 1px solid var(--aa-border);
+  border-radius: var(--aa-radius);
+  margin: 0 0 36px;
+  background: var(--aa-light-grey);
+}
+
+.st-key-search-strip [data-testid="stWidgetLabel"],
+.st-key-search-strip [data-testid="stWidgetLabel"] p {
+  color: var(--aa-ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.st-key-search-strip [data-testid="stHorizontalBlock"] {
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.st-key-search-strip input,
+.st-key-search-strip [data-baseweb="select"] > div,
+.st-key-search-strip [data-testid="stDateInput"] input {
+  min-height: 42px;
+  border-color: var(--aa-border);
+  border-radius: var(--aa-radius);
+  background: var(--aa-white);
+  color: var(--aa-ink);
+}
+
+.st-key-search-action button,
+[data-testid="stButton"] button[kind="primary"] {
+  min-height: 42px;
+  border: 1px solid var(--aa-crimson);
+  border-radius: var(--aa-radius);
+  background: var(--aa-crimson);
+  color: var(--aa-white);
+  font-weight: 600;
+}
+
+.st-key-search-action button:hover,
+[data-testid="stButton"] button[kind="primary"]:hover {
+  border-color: var(--aa-crimson-dark);
+  background: var(--aa-crimson-dark);
+  color: var(--aa-white);
+}
+
+.st-key-flights-section,
+.st-key-ask-aeroassist {
+  min-width: 0;
+  padding: 0 0 24px;
+  margin-bottom: 28px;
+}
+
+.st-key-flights-section h2,
+.st-key-ask-aeroassist h2,
+.st-key-ticket-section h2 {
+  font-size: 24px;
+}
+
+.st-key-flights-section [data-testid="stSelectbox"] {
+  margin-top: 4px;
+}
+
+.st-key-flight-row-0,
+.st-key-flight-row-1,
+.st-key-flight-row-2,
+.st-key-flight-row-3,
+.st-key-flight-row-4,
+.st-key-flight-row-5,
+[class*="st-key-flight-row-"] {
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--aa-border);
+}
+
+[class*="st-key-flight-row-"][class*="-lowest"] {
+  padding-left: 13px;
+  border-left: 3px solid var(--aa-crimson);
+  background: var(--aa-blush);
+}
+
+[class*="st-key-flight-time-"] [data-testid="stText"] {
+  color: var(--aa-ink);
+  font-size: 16px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+[class*="st-key-flight-meta-"] [data-testid="stText"] {
+  color: var(--aa-grey);
+  font-size: 14px;
+}
+
+[class*="st-key-flight-price-"] [data-testid="stText"] {
+  color: var(--aa-ink);
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+[class*="st-key-flight-row-"][class*="-lowest"] [class*="st-key-flight-price-"] [data-testid="stText"] {
+  color: var(--aa-crimson-dark);
+}
+
+[class*="st-key-flight-lowest-"] [data-testid="stText"] {
+  color: var(--aa-crimson-dark);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.st-key-chat-history {
+  border: 1px solid var(--aa-border);
+  border-radius: var(--aa-radius);
+  background: var(--aa-light-grey);
+}
+
+.st-key-chat-user- [data-testid="stChatMessage"],
+[class*="st-key-chat-user-"] [data-testid="stChatMessage"] {
+  width: 82%;
+  margin-left: auto;
+  border: 1px solid var(--aa-crimson);
+  border-radius: var(--aa-radius);
+  background: var(--aa-crimson);
+  color: var(--aa-white);
+}
+
+[class*="st-key-chat-user-"] [data-testid="stChatMessage"] * {
+  color: var(--aa-white) !important;
+}
+
+[class*="st-key-chat-assistant-"] [data-testid="stChatMessage"] {
+  width: 90%;
+  margin-right: auto;
+  border: 1px solid var(--aa-border);
+  border-radius: var(--aa-radius);
+  background: var(--aa-white);
+  color: var(--aa-ink);
+}
+
+[data-testid="stChatMessageAvatar"] {
+  display: none;
+}
+
+.st-key-ask-aeroassist [data-testid="stChatInput"] {
+  margin-top: 12px;
+}
+
+.st-key-ticket-section {
+  position: relative;
+  left: 50%;
+  width: 100vw;
+  box-sizing: border-box;
+  padding: 36px max(24px, calc((100vw - 1200px) / 2));
+  border: 0;
+  margin: 24px 0 0;
+  background: var(--aa-crimson);
+  color: var(--aa-white);
+  transform: translateX(-50%);
+}
+
+.st-key-ticket-section > [data-testid="stHorizontalBlock"] {
+  gap: 40px;
+}
+
+.st-key-ticket-section h2,
+.st-key-ticket-section h3,
+.st-key-ticket-section p,
+.st-key-ticket-section [data-testid="stCaptionContainer"],
+.st-key-ticket-section [data-testid="stCaptionContainer"] p {
+  color: var(--aa-white);
+}
+
+.aa-ticket-heading h2 {
+  margin: 0;
+  color: var(--aa-white);
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.aa-ticket-heading p {
+  max-width: 480px;
+  margin: 12px 0 20px;
+  color: var(--aa-white);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.st-key-ticket-upload-controls {
+  padding: 16px;
+  border: 1px solid var(--aa-border);
+  border-radius: var(--aa-radius);
+  background: var(--aa-white);
+  color: var(--aa-ink);
+}
+
+.st-key-ticket-upload-controls [data-testid="stCaptionContainer"],
+.st-key-ticket-upload-controls [data-testid="stCaptionContainer"] p,
+.st-key-ticket-upload-controls label,
+.st-key-ticket-upload-controls [data-testid="stWidgetLabel"] {
+  color: var(--aa-ink);
+}
+
+/* These cards are white, so undo the red section's white paragraph text. */
+.st-key-ticket-upload-controls p,
+.st-key-ticket-boarding-pass p {
+  color: var(--aa-ink);
+}
+
+.st-key-ticket-section button p {
+  color: inherit;
+}
+
+.st-key-ticket-upload-controls [data-testid="stFileUploader"] {
+  padding: 8px;
+  border-radius: var(--aa-radius);
+  background: var(--aa-white);
+  color: var(--aa-ink);
+}
+
+.st-key-ticket-boarding-pass {
+  min-height: 240px;
+  padding: 20px;
+  border: 1px solid var(--aa-border);
+  border-radius: var(--aa-radius);
+  background: var(--aa-white);
+  color: var(--aa-ink);
+}
+
+.aa-boarding-pass {
+  min-height: 240px;
+  padding: 20px;
+  border: 1px solid var(--aa-border);
+  border-radius: var(--aa-radius);
+  background: var(--aa-white);
+  color: var(--aa-ink);
+}
+
+.st-key-ticket-boarding-pass [data-testid="stCaptionContainer"],
+.st-key-ticket-boarding-pass [data-testid="stCaptionContainer"] p {
+  color: var(--aa-grey);
+}
+
+.aa-ticket-label {
+  display: block;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed var(--aa-border);
+  color: var(--aa-crimson);
+  font-family: "Mulish", "Segoe UI", Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.aa-sample-note {
+  display: block;
+  padding-top: 8px;
+  color: var(--aa-grey);
+  font-size: 13px;
+}
+
+.aa-ticket-route {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 0 18px;
+  color: var(--aa-ink);
+  font-family: "Mulish", "Segoe UI", Arial, sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.aa-ticket-route i {
+  flex: 1;
+  border-top: 1px dashed var(--aa-border);
+}
+
+.aa-ticket-sample-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.aa-ticket-sample-grid div {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.aa-ticket-sample-grid small {
+  color: var(--aa-grey);
+  font-size: 13px;
+}
+
+.aa-ticket-sample-grid strong {
+  overflow-wrap: anywhere;
+  color: var(--aa-ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.st-key-ticket-corrections {
+  padding: 16px;
+  border-top: 1px dashed var(--aa-border);
+  margin-top: 16px;
+  background: var(--aa-white);
+}
+
+.st-key-ticket-corrections h4 {
+  color: var(--aa-ink);
+  font-size: 18px;
+}
+
+.st-key-ticket-corrections [data-testid="stWidgetLabel"],
+.st-key-ticket-corrections label {
+  color: var(--aa-ink);
+}
+
+.st-key-ticket-corrections input {
+  border-color: var(--aa-border);
+  background: var(--aa-white);
+  color: var(--aa-ink);
+}
+
+.st-key-ticket-section button {
+  border-color: var(--aa-crimson);
+  background: var(--aa-white);
+  color: var(--aa-crimson-dark);
+}
+
+.st-key-ticket-section button:hover {
+  border-color: var(--aa-crimson-dark);
+  background: var(--aa-blush);
+  color: var(--aa-crimson-dark);
+}
+
+.aa-footer {
+  padding: 20px 0 0;
+  border-top: 1px solid var(--aa-border);
+  margin-top: 24px;
+  color: var(--aa-grey);
+  font-size: 14px;
+}
+
+.aa-footer strong {
+  color: var(--aa-ink);
+}
+
+button,
+input,
+[role="combobox"],
+[data-baseweb="select"] > div {
+  border-radius: var(--aa-radius);
+}
+
+button {
+  border-color: var(--aa-border);
+  color: var(--aa-ink);
+  background: var(--aa-white);
+  box-shadow: none;
+}
+
+button:hover {
+  border-color: var(--aa-crimson-dark);
+  color: var(--aa-crimson-dark);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+[role="combobox"]:focus-visible,
+[data-baseweb="select"] > div:focus-within {
+  outline: 3px solid var(--aa-ink) !important;
+  outline-offset: 3px;
+}
+
+.st-key-ticket-section a:focus-visible,
+.st-key-ticket-section button:focus-visible,
+.st-key-ticket-section input:focus-visible,
+.st-key-search-action button:focus-visible {
+  outline-color: var(--aa-white) !important;
+}
+
+[data-testid="stAlert"] {
+  position: relative;
+  border: 1px solid var(--aa-amber-ink);
+  border-radius: var(--aa-radius);
+  background: var(--aa-amber);
+  color: var(--aa-amber-ink);
+}
+
+[data-testid="stAlert"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stAlert"] [data-testid="stMarkdownContainer"] {
+  color: var(--aa-amber-ink);
+}
+
+[data-testid="stAlert"] svg {
+  color: var(--aa-amber-ink);
+}
+
+.aa-anchor {
+  display: block;
+  position: relative;
+  top: -84px;
+  visibility: hidden;
+}
+
+@media (max-width: 900px) {
+  .aa-nav {
+    gap: 16px;
+  }
+
+  .aa-nav a {
+    font-size: 14px;
+  }
+
+  .aa-hero-copy h1 {
+    font-size: 46px;
+  }
+
+  .st-key-search-strip {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  .block-container {
+    width: calc(100% - 32px);
+  }
+
+  .aa-top-nav {
+    min-height: 72px;
+    gap: 12px;
+  }
+
+  .aa-nav {
+    display: none;
+  }
+
+  .st-key-top-bar:has(.st-key-delete-session-action) .aa-top-nav {
+    padding-right: 116px;
+  }
+
+  .aa-brand {
+    font-size: 18px;
+  }
+
+  .st-key-hero-section,
+  .st-key-hero-section > [data-testid="stHorizontalBlock"] {
+    min-height: 0;
+  }
+
+  .st-key-hero-section > [data-testid="stHorizontalBlock"] {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .st-key-hero-section [data-testid="column"] {
+    width: 100% !important;
+    flex: 1 1 100% !important;
+  }
+
+  .aa-hero-copy {
+    padding: 36px 0;
+  }
+
+  .aa-hero-copy h1 {
+    font-size: 36px;
+    letter-spacing: -0.8px;
+  }
+
+  .aa-hero-copy p {
+    margin-top: 16px;
+    font-size: 17px;
+  }
+
+  .aa-hero-links {
+    gap: 8px;
+    margin-top: 20px;
+  }
+
+  .aa-hero-art {
+    width: 100vw;
+    min-height: 100px;
+    margin-inline: calc((100% - 100vw) / 2);
+    clip-path: none;
+  }
+
+  .aa-hero-art svg {
+    width: 200px;
+    max-height: 96px;
+  }
+
+  .st-key-search-strip {
+    padding: 16px;
+    margin-top: 24px;
+    margin-bottom: 32px;
+  }
+
+  .st-key-search-strip > [data-testid="stVerticalBlock"] > [data-testid="stHorizontalBlock"] {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .st-key-search-strip [data-testid="column"] {
+    width: 100% !important;
+    flex: 1 1 100% !important;
+    min-width: 0 !important;
+  }
+
+  .st-key-search-strip [data-testid="stButton"] {
+    width: 100%;
+  }
+
+  [data-testid="column"] {
+    min-width: 0 !important;
+  }
+
+  [data-testid="stHorizontalBlock"]:has(.st-key-flights-section):has(.st-key-ask-aeroassist) {
+    flex-direction: column;
+  }
+
+  [data-testid="stHorizontalBlock"]:has(.st-key-flights-section):has(.st-key-ask-aeroassist) > [data-testid="column"] {
+    width: 100% !important;
+    flex: 1 1 100% !important;
+  }
+
+  [class*="st-key-flight-row-"] > [data-testid="stVerticalBlock"] > [data-testid="stHorizontalBlock"] {
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  [class*="st-key-flight-row-"] [data-testid="column"] {
+    width: auto !important;
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+  }
+
+  [class*="st-key-flight-row-"] [data-testid="column"]:last-child {
+    flex: 0 0 auto !important;
+  }
+
+  [class*="st-key-flight-row-"] [data-testid="stText"] {
+    overflow-wrap: anywhere;
+  }
+
+  [class*="st-key-chat-user-"] [data-testid="stChatMessage"],
+  [class*="st-key-chat-assistant-"] [data-testid="stChatMessage"] {
+    width: 100%;
+  }
+
+  .st-key-ticket-section {
+    padding: 28px 16px;
+  }
+
+  .st-key-ticket-section > [data-testid="stHorizontalBlock"] {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .st-key-ticket-section [data-testid="column"] {
+    width: 100% !important;
+    flex: 1 1 100% !important;
+  }
+
+  .aa-ticket-heading h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 400px) {
+  .block-container {
+    width: calc(100% - 24px);
+  }
+
+  .aa-hero-links {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .aa-ticket-sample-grid {
+    gap: 12px 8px;
+  }
+
+  .st-key-search-strip {
+    padding: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aa-primary-link,
+  .aa-secondary-link {
+    transition: none;
+  }
+}

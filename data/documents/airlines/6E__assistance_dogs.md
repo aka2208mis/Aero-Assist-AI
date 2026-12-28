@@ -1,0 +1,2 @@
+# IndiGo pets and guide dogs
+IndiGo's baggage rules do not allow animals in cabin or checked baggage, so ordinary pets such as cats and dogs cannot be taken along. Service and guide dogs for passengers with a sensory impairment are accepted, except on ATR aircraft. Book through the IndiGo call centre and give at least 48 hours' notice. Only one guide dog is allowed per aircraft. The passenger sits in the first-row window seat, and the dog may not occupy a seat.

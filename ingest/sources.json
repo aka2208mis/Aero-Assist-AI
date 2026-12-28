@@ -1,0 +1,13 @@
+[
+  {
+    "title": "US DOT Refund Guidance",
+    "url": "https://www.transportation.gov/briefing-room/what-airline-passengers-need-know-about-dots-automatic-refund-rule",
+    "path": "data/documents/dot_refunds.md",
+    "airline_code": "ALL",
+    "topic": "refunds",
+    "region": "US",
+    "trip_type": "any",
+    "last_checked": "2026-12-27",
+    "section": "Significant delays and refunds"
+  }
+]

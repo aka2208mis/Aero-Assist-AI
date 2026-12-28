@@ -1,0 +1,16 @@
+title,url,path,airline_code,topic,region,trip_type,last_checked,section,source_type
+Air India: cabin baggage,https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html,data/documents/airlines/AI__cabin_baggage.md,AI,cabin baggage,global,any,2026-12-28,,policy
+Air India: checked baggage,https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html,data/documents/airlines/AI__checked_baggage.md,AI,checked baggage,global,any,2026-12-28,,policy
+Air India: excess baggage,https://www.airindia.com/in/en/travel-information/baggage-guidelines/excess-baggage.html,data/documents/airlines/AI__excess_baggage.md,AI,excess baggage,global,any,2026-12-28,,policy
+Air India: changes and refunds,https://www.airindia.com/in/en/manage/request-refund.html,data/documents/airlines/AI__changes_refunds.md,AI,changes and refunds,global,any,2026-12-28,,policy
+Air India: web check-in,https://www.airindia.com/in/en/manage/web-checkin.html,data/documents/airlines/AI__web_check_in.md,AI,check-in,global,any,2026-12-28,,policy
+Air India: travelling with pets,https://www.airindia.com/in/en/travel-information/travelling-with-pets.html,data/documents/airlines/AI__pets.md,AI,pets,global,any,2026-12-28,,policy
+IndiGo: baggage allowance,https://www.goindigo.in/travel-information/en/baggage-allowance.html,data/documents/airlines/6E__baggage.md,6E,baggage,global,any,2026-12-28,,policy
+IndiGo: fees and charges,https://www.goindigo.in/information/fees-and-charges.html,data/documents/airlines/6E__fees.md,6E,fees,global,any,2026-12-28,,policy
+IndiGo: conditions of carriage,https://www.goindigo.in/information/conditions-of-carriage.html,data/documents/airlines/6E__conditions.md,6E,conditions of carriage,global,any,2026-12-28,,policy
+IndiGo: cancellations,https://www.goindigo.in/cancellation.html,data/documents/airlines/6E__cancelled_flights.md,6E,cancellations,global,any,2026-12-28,,policy
+IndiGo: unaccompanied minors,https://www.goindigo.in/travel-information/en/unaccompanied-minor.html,data/documents/airlines/6E__unaccompanied_minors.md,6E,unaccompanied minors,global,any,2026-12-28,,policy
+IndiGo: special assistance,https://www.goindigo.in/information/special-and-disability-assistance.html,data/documents/airlines/6E__assistance_dogs.md,6E,pets and guide dogs,global,any,2026-12-28,,policy
+Akasa Air: cancellation policy,https://www.akasaair.com/quick-links/cancellation-policy,data/documents/airlines/QP__cancellation.md,QP,changes and cancellations,global,any,2026-12-28,,policy
+Akasa Air: baggage,https://www.akasaair.com/add-ons/excess-baggage,data/documents/airlines/QP__baggage.md,QP,baggage,global,any,2026-12-28,,policy
+Akasa Air: conditions of carriage,https://www.akasaair.com/quick-links/conditions-of-carriage,data/documents/airlines/QP__conditions.md,QP,conditions of carriage,global,any,2026-12-28,,policy
