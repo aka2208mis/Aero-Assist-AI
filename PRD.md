@@ -8,7 +8,7 @@
 | **Language** | Python 3.12, including the web interface |
 | **Answer model** | Groq (free plan) |
 | **Flight data** | SerpApi Google Flights API (free plan) |
-| **Status** | Runs on a local computer. Not yet on GitHub and not deployed |
+| **Status** | Runs on a local computer. The code is on [GitHub](https://github.com/aka2208mis/Aero-Assist-AI). Not deployed |
 
 **Status words used in this document**
 
@@ -344,7 +344,7 @@ If Groq is unavailable, the chat returns 200 with the status `service_busy`. If 
 | Tests (`pytest`) | 50 passed |
 | Code style (`ruff` on `src`, `ui`, `ingest`, `tests`) | Passed |
 
-`.github/workflows/ci.yml` runs both on GitHub for each pull request and each push to `main`. It has not run yet, because the project is not on GitHub.
+`.github/workflows/ci.yml` runs both on GitHub for each pull request and each push to `main`. The first run passed on 28 December 2026.
 
 ### 10.2 Targets before a public launch
 
@@ -421,7 +421,7 @@ Aero Assist AI/
 
 | Order | Step | Finished when |
 |---|---|---|
-| 1 | Put the project on GitHub | The first push is made, without `.env`, and the GitHub checks pass |
+| 1 | Put the project on GitHub | Done on 28 December 2026 |
 | 2 | Write the test questions | The targets in section 10.2 are measured |
 | 3 | Improve the library | DGCA rules and more topics are added |
 | 4 | Fix the main limits | Long Groq waits no longer show an error, and more airports are listed |
@@ -449,7 +449,7 @@ Round trips, tickets with several flights, more airlines, Hindi, and live flight
 | Cover Air India, IndiGo and Akasa Air | Decided |
 | Use live flight data | Decided |
 | Keep Qdrant local | Decided |
-| Host the code on GitHub | Decided |
+| Host the code in a public GitHub repository | Decided |
 
 ## 17. Change history
 
